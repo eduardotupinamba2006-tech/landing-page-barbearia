@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbearia Vintage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">✂️ Vintage Barber</div>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#agendar">Agendar</a>
+      <a href="#local">Local</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Estilo clássico,<br>atitude moderna.</h1>
+    <p>Cortes precisos, barba na régua e um ambiente feito para você relaxar.</p>
+    <button class="btn-primary" onclick="document.getElementById('agendar').scrollIntoView({behavior:'smooth'})">Agendar horário</button>
+  </section>
+
+  <section class="servicos" id="servicos">
+    <h2>Serviços</h2>
+    <div class="grid">
+      <div class="card"><h3>Corte Clássico</h3><p>R$ 45</p></div>
+      <div class="card"><h3>Barba Completa</h3><p>R$ 35</p></div>
+      <div class="card"><h3>Corte + Barba</h3><p>R$ 70</p></div>
+      <div class="card"><h3>Sobrancelha</h3><p>R$ 20</p></div>
+    </div>
+  </section>
+
+  <section class="agendar" id="agendar">
+    <h2>Agende seu horário</h2>
+    <form id="booking-form">
+      <input type="text" id="name" placeholder="Seu nome" required>
+      <select id="service" required>
+        <option value="">Escolha o serviço</option>
+        <option>Corte Clássico</option>
+        <option>Barba Completa</option>
+        <option>Corte + Barba</option>
+        <option>Sobrancelha</option>
+      </select>
+      <input type="date" id="date" required>
+      <select id="time" required>
+        <option value="">Escolha o horário</option>
+        <option>09:00</option><option>10:00</option><option>11:00</option>
+        <option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option>
+      </select>
+      <button type="submit" class="btn-primary">Confirmar agendamento</button>
+    </form>
+    <p id="confirmation" class="confirmation"></p>
+  </section>
+
+  <section class="local" id="local">
+    <h2>Onde estamos</h2>
+    <p>📍 Rua dos Barbeiros, 88 — Centro</p>
+    <p>🕒 Seg a Sáb, 9h às 19h</p>
+  </section>
+
+  <footer><p>© 2026 Vintage Barber. Todos os direitos reservados.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
